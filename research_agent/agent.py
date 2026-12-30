@@ -19,7 +19,7 @@ def create_research_agent():
     # Connect CrewAI to Groq
     llm = LLM(
 
-        model="openai/gpt-oss-120b",
+        model="openai/openai/gpt-oss-120b",
 
         custom_openai=True,
 
